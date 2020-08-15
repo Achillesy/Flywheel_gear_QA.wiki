@@ -1,7 +1,7 @@
-# Tutorial
-[Gear Building Tutorial](https://docs.flywheel.io/hc/en-us/articles/360041766774-Gear-Building-Tutorial)
-## Environment Setup
-### Docker
+# 一，Tutorial 简介
+[Gear Building Tutorial](https://docs.flywheel.io/hc/en-us/articles/360041766774-Gear-Building-Tutorial) 官方指南
+## 1. Environment Setup 设置开发环境
+### a) Docker 建立虚拟环境
   * Ubuntu Focal 20.04(LTS)
 ```bash
 sudo apt-get remove docker docker-engine docker.io containerd runc
