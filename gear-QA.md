@@ -1,8 +1,3 @@
-# gear_QA
-Build context for a Flywheel Gear that can run Matlab code.
-> 屢讀屢叫絕，輒拍案浮一大白。 ![image](img/looking.svg)
-
-
 # Tutorial
 [Gear Building Tutorial](https://docs.flywheel.io/hc/en-us/articles/360041766774-Gear-Building-Tutorial)
 ## Environment Setup
