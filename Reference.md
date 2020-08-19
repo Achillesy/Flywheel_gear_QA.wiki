@@ -7,6 +7,9 @@
 
 [Gear-toolkit’s Documentation](https://flywheel-io.gitlab.io/public/gear-toolkit/index.html)
 
+[flywheel-tutorials](https://gitlab.com/flywheel-io/public/flywheel-tutorials)
+  * [Batch Run Flywheel Gears with SDK](https://gitlab.com/flywheel-io/public/flywheel-tutorials/-/blob/master/python/batch-run-gears.ipynb)
+
 ## MATLAB
 [Matlab Compiler Runtime](https://www.mathworks.com/products/compiler/matlab-runtime.html) MATLAB运行时
 
@@ -25,3 +28,6 @@ MRIQC is part of the MRI image analysis and reproducibility platform offered by 
 Chris Rorden's dcm2niix is a popular tool for converting images from the complicated formats used by scanner manufacturers (DICOM, PAR/REC) to the simple NIfTI format used by many scientific tools. dcm2niix works for all modalities (CT, MRI, PET, SPECT) and sequence types.
 
 [csv-import](https://github.com/flywheel-apps/csv-import): Parse a CSV and place CSV info into Subject info using the Python SDK
+
+[bids-fmriprep](https://github.com/flywheel-apps/bids-fmriprep): Flywheel Gear which runs fMRIprep on BIDS-curated data.
+This can run at the [project, subject or session](https://github.com/flywheel-apps/bids-fmriprep/blob/master/run.py#L48) level.
