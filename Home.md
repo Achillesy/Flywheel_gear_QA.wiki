@@ -23,8 +23,8 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 # 2.List the versions available in your repo:
 apt-cache madison docker-ce
-</code>
-<code bash>
+```
+```bash
 sudo groupadd docker
 sudo usermod -aG docker $USER
 newgrp docker
