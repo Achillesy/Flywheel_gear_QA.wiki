@@ -1,7 +1,8 @@
 [Gear Building Tutorial](https://docs.flywheel.io/hc/en-us/articles/360041766774-Gear-Building-Tutorial) 参照官方指南
 ## 一，Environment Setup 设置开发环境
 ### 1.Docker 安装虚拟环境
-  * Ubuntu Focal 20.04(LTS)\\
+  * Ubuntu Focal 20.04(LTS)
+
 https://docs.docker.com/engine/install/ubuntu/
 ```bash
 # SET UP THE REPOSITORY
@@ -24,10 +25,17 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 # 2.List the versions available in your repo:
 apt-cache madison docker-ce
 ```
+
+https://docs.docker.com/engine/install/linux-postinstall/
 ```bash
+# Post-installation steps for Linux
+# 1.Create the docker group.
 sudo groupadd docker
+# 2.Add your user to the docker group.
 sudo usermod -aG docker $USER
+# 3.Log out and log back in so that your group membership is re-evaluated.
 newgrp docker
+# 4.Verify that you can run docker commands without sudo.
 docker version
 docker login
 docker run hello-world
