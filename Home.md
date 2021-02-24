@@ -1,15 +1,21 @@
 [Gear Building Tutorial](https://docs.flywheel.io/hc/en-us/articles/360041766774-Gear-Building-Tutorial) 参照官方指南
 ## 一，Environment Setup 设置开发环境
 ### 1.Docker 安装虚拟环境
-  * Ubuntu Focal 20.04(LTS)
+  * Ubuntu Focal 20.04(LTS)\\
 https://docs.docker.com/engine/install/ubuntu/
 ```bash
+# SET UP THE REPOSITORY
+# 1.Update the apt package index and install packages to allow apt to use a repository over HTTPS:
 sudo apt-get remove docker docker-engine docker.io containerd runc
 sudo apt-get update
 sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
+# 2.Add Docker’s official GPG key:
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 sudo apt-key fingerprint 0EBFCD88
+# 3.Use the following command to set up the stable repository.
 sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+# INSTALL DOCKER ENGINE
+# 1.Update the apt package index, and install the latest version of Docker Engine and container.
 sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 apt-cache madison docker-ce
